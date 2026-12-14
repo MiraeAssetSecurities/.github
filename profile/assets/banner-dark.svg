@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="774" height="230" viewBox="0 0 774 230" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="773" height="132" rx="14" fill="#1b2a45"/>
+<text x="387.0" y="52" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" letter-spacing="0.5">MIRAE ASSET SECURITIES</text>
+<text x="387.0" y="84" text-anchor="middle" font-size="17" fill="#f0883e">AI Engineering · Repository Overview</text>
+<text x="387.0" y="112" text-anchor="middle" font-size="14" fill="#c9d1d9">Knowledge Platform · LLM · AI Applications · MLOps</text>
+<rect x="0.5" y="144.5" width="183.5" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="92.2" y="184" text-anchor="middle" font-size="26" font-weight="600" fill="#e6edf3">32</text>
+<text x="92.2" y="210" text-anchor="middle" font-size="13" fill="#8b949e">Repositories</text>
+<rect x="197.0" y="144.5" width="183.5" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="288.8" y="184" text-anchor="middle" font-size="26" font-weight="600" fill="#e6edf3">26</text>
+<text x="288.8" y="210" text-anchor="middle" font-size="13" fill="#8b949e">Private</text>
+<rect x="393.5" y="144.5" width="183.5" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="485.2" y="184" text-anchor="middle" font-size="26" font-weight="600" fill="#e6edf3">6</text>
+<text x="485.2" y="210" text-anchor="middle" font-size="13" fill="#8b949e">Public</text>
+<rect x="590.0" y="144.5" width="183.5" height="84" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="681.8" y="184" text-anchor="middle" font-size="26" font-weight="600" fill="#e6edf3">0</text>
+<text x="681.8" y="210" text-anchor="middle" font-size="13" fill="#8b949e">Archived</text>
+</svg>
