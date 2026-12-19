@@ -187,7 +187,7 @@
 <rect x="378" y="20" width="11" height="11" rx="2" fill="#0e4429"><title>2026-06-07 · 커밋 4</title></rect>
 <rect x="378" y="34" width="11" height="11" rx="2" fill="#26a641"><title>2026-06-08 · 커밋 27</title></rect>
 <rect x="378" y="48" width="11" height="11" rx="2" fill="#006d32"><title>2026-06-09 · 커밋 17</title></rect>
-<rect x="378" y="62" width="11" height="11" rx="2" fill="#39d353"><title>2026-06-10 · 커밋 35</title></rect>
+<rect x="378" y="62" width="11" height="11" rx="2" fill="#26a641"><title>2026-06-10 · 커밋 35</title></rect>
 <rect x="378" y="76" width="11" height="11" rx="2" fill="#39d353"><title>2026-06-11 · 커밋 43</title></rect>
 <rect x="378" y="90" width="11" height="11" rx="2" fill="#26a641"><title>2026-06-12 · 커밋 33</title></rect>
 <rect x="378" y="104" width="11" height="11" rx="2" fill="#161b22"><title>2026-06-13 · 커밋 0</title></rect>
@@ -228,7 +228,7 @@
 <rect x="448" y="90" width="11" height="11" rx="2" fill="#161b22"><title>2026-07-17 · 커밋 0</title></rect>
 <rect x="448" y="104" width="11" height="11" rx="2" fill="#161b22"><title>2026-07-18 · 커밋 0</title></rect>
 <rect x="462" y="20" width="11" height="11" rx="2" fill="#161b22"><title>2026-07-19 · 커밋 0</title></rect>
-<rect x="462" y="34" width="11" height="11" rx="2" fill="#39d353"><title>2026-07-20 · 커밋 35</title></rect>
+<rect x="462" y="34" width="11" height="11" rx="2" fill="#26a641"><title>2026-07-20 · 커밋 35</title></rect>
 <rect x="462" y="48" width="11" height="11" rx="2" fill="#39d353"><title>2026-07-21 · 커밋 44</title></rect>
 <rect x="462" y="62" width="11" height="11" rx="2" fill="#39d353"><title>2026-07-22 · 커밋 37</title></rect>
 <rect x="462" y="76" width="11" height="11" rx="2" fill="#39d353"><title>2026-07-23 · 커밋 45</title></rect>
@@ -384,7 +384,8 @@
 <rect x="756" y="48" width="11" height="11" rx="2" fill="#26a641"><title>2026-12-15 · 커밋 21</title></rect>
 <rect x="756" y="62" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-16 · 커밋 1</title></rect>
 <rect x="756" y="76" width="11" height="11" rx="2" fill="#26a641"><title>2026-12-17 · 커밋 28</title></rect>
-<rect x="756" y="90" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-18 · 커밋 2</title></rect>
+<rect x="756" y="90" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-18 · 커밋 60</title></rect>
+<rect x="756" y="104" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-19 · 커밋 0</title></rect>
 <text x="618" y="137" fill="#8b949e">적음</text>
 <rect x="644" y="128" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="658" y="128" width="11" height="11" rx="2" fill="#0e4429"/>
