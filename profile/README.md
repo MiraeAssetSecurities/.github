@@ -9,7 +9,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MiraeAssetSecurities/.github/main/profile/assets/grass-dark.svg"><img alt="커밋 잔디" src="https://raw.githubusercontent.com/MiraeAssetSecurities/.github/main/profile/assets/grass-light.svg"></picture>
 
 <!-- AUTO:STATS:START -->
-<sub>최근 1년 커밋 5,519 · 2026-12-23 기준</sub>
+<sub>최근 1년 커밋 5,525 · 2026-12-24 기준</sub>
 <!-- AUTO:STATS:END -->
 
 </div>
